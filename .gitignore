@@ -1,0 +1,10 @@
+data/
+data.*/
+node_modules/
+scratch/ui-snap/
+scratch/prof/
+*.log
+*.tmp
+*.bak
+*.zip
+.DS_Store
